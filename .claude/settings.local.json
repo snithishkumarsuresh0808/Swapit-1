@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app:*)",
+      "Bash(rm:*)",
+      "Bash(python:*)",
+      "Bash(venvScriptspip install:*)",
+      "Bash(taskkill:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir app)",
+      "Bash(pip install:*)",
+      "Bash(dir:*)",
+      "Bash(cat:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git config:*)",
+      "Bash(git remote set-url:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(if not exist backend.env copy backend.env.example backend.env)",
+      "Bash(test:*)",
+      "Bash(cp:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(curl:*)",
+      "Bash(cmdkey:*)",
+      "Bash(git credential-manager-core:*)",
+      "Bash(git clone:*)",
+      "Bash(gh auth:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
